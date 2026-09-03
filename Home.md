@@ -1,5 +1,5 @@
 # Welcome to the Kratom Mod wiki!
-![Logo](url)
+![Logo](https://raw.githubusercontent.com/nibujin/Kratom-Mod/refs/heads/26.2/src/main/resources/assets/kratom/logo.png)
 **Kratom Mod** introduces a complete agricultural and processing loop to Minecraft, allowing players to grow crops, dry leaves, and use mortars to produce potent herbal items.
 
 Here you can find farming mechanics, processing guides and crafting recipes.
